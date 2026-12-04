@@ -1,0 +1,14 @@
+{
+  "name": "bolao",
+  "version": "0.1.0",
+  "description": "Football pool platform with a rules language, locked predictions, exact elimination with proof and exact chances.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test \"test/**/*.test.ts\""
+  }
+}
